@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Form</title>
+  </head>
+  <body>
+    <h1>Register Form</h1>
+    <p>กรุณากรอกข้อมูลให้ครบถ้วน</p>
+    <form action="" method="get">
+      <label>
+        กรอกชื่อผู้ใช้:
+        <input id="cname" type="text" name="cname" required />
+      </label>
+      <label>
+        รหัสผ่าน:
+        <input id="password" type="password" name="password" required />
+      </label>
+      </br>
+      <label>
+        อีเมล:
+        <input id="email" type="email" name="email" required />
+      </label>
+      <p>เลือกแพ็กเกจ</p>
+      <label>
+        ฟรี(Free)
+        <input type="radio" name="package"  />
+      </label>
+      <label>
+        พรีเมียม(Premium)
+        <input type="radio" name="package" />
+      </label>
+      <br />
+      <p>ความสนใจ</p>
+      <label>
+        ดูหนัง
+        <input type="checkbox" name="interest" value="movie" />
+      </label>
+      <label>
+        ฟังเพลง
+        <input type="checkbox" name="interest" value="music" />
+      </label>
+      <label>
+        เล่นเกม
+        <input type="checkbox" name="interest" value="game" />
+      </label>
+      <label for="">
+    </br>
+</br>
+      <button type="submit">ยืนยันการสมัคร</button>
+    </form>
+  </body>
+</html>
